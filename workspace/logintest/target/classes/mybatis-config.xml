@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE configuration
+  PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-config.dtd">
+
+<configuration>
+
+    <!-- 전역 설정 -->
+    <settings>
+        <!-- 자동 매핑: 컬럼명과 필드명이 다를 경우 camelCase로 변환 -->
+        <setting name="mapUnderscoreToCamelCase" value="true" />
+        <!-- 로깅 (개발 중에는 DEBUG) -->
+        <setting name="logImpl" value="STDOUT_LOGGING"/>
+    </settings>
+
+    <!-- Type Alias: model 패키지를 지정하면 클래스명만으로 참조 가능 -->
+    <typeAliases>
+        <package name="model"/>
+    </typeAliases>
+
+</configuration>
